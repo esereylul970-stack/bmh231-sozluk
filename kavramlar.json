@@ -190,6 +190,7 @@
     "tanim": "Veritabanındaki tabloları ve kayıtları, ham SQL sorguları yazmak yerine programlama dilindeki nesneler ve metotlar üzerinden yönetmeyi sağlayan nesne-ilişki eşleme tekniğidir.",
     "ornek": "Veritabanındaki kavram kayıtlarını nesne metotlarıyla çekmek veya kaydetmek için ORM kullanmak SQL yazımını soyutlar."
   },
+  
   {
     "id": 25,
     "terim": "MVC",
@@ -197,6 +198,7 @@
     "hafta": 11,
     "tanim": "Uygulama kodunu veri ve iş kuralları (Model), kullanıcıya sunulan görünüm (View) ve isteği yönetip ikisi arasında koordinasyon sağlayan denetleyici (Controller) olarak üç göreve ayıran mimari desendir.",
     "ornek": "ASP.NET Core MVC ve Laravel'de isteği Controller karşılar, veriyi Model üzerinden alır ve sonucu View ile yanıtlar."
-  }
+  },
+
   
 ]
