@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BMH231 Kavram Sözlüğü - [Eylül Eser]</title>
+  <link rel="stylesheet" href="stil.css">
+</head>
+<body>
+
+  <header class="ust-bilgi">
+    <h1>BMH231 Web Programlama Kavram Sözlüğü</h1>
+    <p>Web programlama dersi boyunca öğrenilen temel terimlerin Türkçe açıklamaları ve uygulama örnekleri.</p>
+    <p class="yazar">Hazırlayan: [Eylül Eser]</p>
+  </header>
+
+  <section class="arac-cubugu" aria-label="Arama ve Hafta Filtreleri">
+    <div class="arama-grubu">
+      <label for="arama-kutusu">Kavram Ara:</label>
+      <input type="search" id="arama-kutusu" name="arama" placeholder="Terim veya tanım yazın...">
+    </div>
+
+    <div class="hafta-dugmeleri">
+      <button type="button" class="aktif">Tümü</button>
+      <button type="button">Hafta 2</button>
+      <button type="button">Hafta 4</button>
+      <button type="button">Hafta 5</button>
+      <button type="button">Hafta 6</button>
+      <button type="button">Hafta 7</button>
+      <button type="button">Hafta 9</button>
+      <button type="button">Hafta 10</button>
+      <button type="button">Hafta 11</button>
+    </div>
+  </section>
+
+  <main class="kart-listesi">
+    <article class="kart">
+      <h2>IP Adresi <span class="ingilizce">Internet Protocol Address</span></h2>
+      <p class="etiket">Hafta 2</p>
+      <p>İnternete veya yerel bir ağa bağlı her cihazı tanımlayan ve veri paketlerinin kaynaktan hedefe yönlendirilmesini sağlayan sayısal adrestir.</p>
+      <p class="ornek"><strong>Örnek:</strong> Kendi bilgisayarımızda geliştirdiğimiz bir web sunucusunu test ederken tarayıcıda localhost veya 127.0.0.1 adresini kullanırız.</p>
+    </article>
+
+    <article class="kart">
+      <h2>Dal (Dallanma) <span class="ingilizce">Branch</span></h2>
+      <p class="etiket">Hafta 4</p>
+      <p>Git deposunda ana çalışma hattındaki (main) çalışan kodu bozmadan yeni özellikler geliştirmek veya hata düzeltmek için oluşturulan bağımsız çalışma hattıdır.</p>
+      <p class="ornek"><strong>Örnek:</strong> İletişim sayfasını eklerken ana projeyi etkilememek için git switch -c iletisim komutuyla yeni bir dal açıp işimiz bitince main ile birleştiririz.</p>
+    </article>
+
+    <article class="kart">
+      <h2>CSS Grid <span class="ingilizce">CSS Grid Layout</span></h2>
+      <p class="etiket">Hafta 5</p>
+      <p>Web sayfasındaki öğeleri hem satır hem de sütun ekseninde iki boyutlu bir ızgara sistemine göre yerleştirmeyi sağlayan modern CSS düzen modelidir.</p>
+      <p class="ornek"><strong>Örnek:</strong> Proje kartlarını medya sorgusu yazmadan ekran genişliğine göre otomatik sığdırmak için grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)) kullanılır.</p>
+    </article>
+
+    <article class="kart">
+      <h2>Async / Await <span class="ingilizce">Async / Await</span></h2>
+      <p class="etiket">Hafta 7</p>
+      <p>Promise tabanlı asenkron işlemleri, karmaşık .then() zincirleri kurmadan sanki senkron (satır satır bekleyen) kodmuş gibi okunaklı yazmayı sağlayan JavaScript sözdizimidir.</p>
+      <p class="ornek"><strong>Örnek:</strong> async bir fonksiyon içinde const yanit = await fetch('/api/projeler') yazarak sunucu cevabı gelene kadar ilgili satırın beklemesini sağlarız.</p>
+    </article>
+
+    <article class="kart">
+      <h2>Sunucu Taraflı Oluşturma <span class="ingilizce">Server-Side Rendering (SSR)</span></h2>
+      <p class="etiket">Hafta 10</p>
+      <p>Kullanıcı bir sayfayı her istediğinde sunucunun güncel verileri çekip tam dolu HTML sayfasını o anda oluşturarak tarayıcıya gönderdiği render yaklaşımıdır.</p>
+      <p class="ornek"><strong>Örnek:</strong> Haber siteleri veya e-ticaret ürün sayfaları, arama motorlarının içeriği kolayca dizine ekleyebilmesi ve ilk açılışın hızlı görünmesi için SSR kullanır.</p>
+    </article>
+
+    <article class="kart">
+      <h2>Ara Katman Yazılımı <span class="ingilizce">Middleware</span></h2>
+      <p class="etiket">Hafta 11</p>
+      <p>Backend uygulamalarında istemciden gelen HTTP isteği ile sunucunun vereceği yanıt arasında sırayla çalışan; kayıt tutma, veri ayrıştırma veya yetki kontrolü yapan ara fonksiyonlardır.</p>
+      <p class="ornek"><strong>Örnek:</strong> Express.js sunucusunda gelen istek gövdesini JSON olarak okumak için app.use(express.json()) ara katman yazılımı kullanılır.</p>
+    </article>
+  </main>
+
+  <footer class="alt-bilgi">
+    <p>BMH231 Web Programlama | Öğrenci No: [16008125064] | 2026</p>
+  </footer>
+
+</body>
+</html>
