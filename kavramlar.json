@@ -1,0 +1,122 @@
+[
+  {
+    "id": 1,
+    "terim": "IP Adresi",
+    "ingilizce": "Internet Protocol Address",
+    "hafta": 2,
+    "tanim": "İnternete veya yerel bir ağa bağlı her cihazı tanımlayan ve veri paketlerinin kaynaktan hedefe yönlendirilmesini sağlayan sayısal adrestir.",
+    "ornek": "Kendi bilgisayarımızda geliştirdiğimiz bir web sunucusunu test ederken tarayıcıda localhost veya 127.0.0.1 adresini kullanırız."
+  },
+  {
+    "id": 2,
+    "terim": "Port Numarası",
+    "ingilizce": "Port Number",
+    "hafta": 2,
+    "tanim": "Aynı sunucu üzerinde çalışan farklı ağ hizmetlerini birbirinden ayırt etmek için kullanılan 0 ile 65535 arasındaki 16 bitlik sayısal kapı numarasıdır.",
+    "ornek": "Web tarayıcıları güvenli HTTPS bağlantıları için varsayılan olarak 443 portunu, Node.js geliştirme sunucuları ise genellikle 3000 portunu dinler."
+  },
+  {
+    "id": 3,
+    "terim": "URL",
+    "ingilizce": "Uniform Resource Locator",
+    "hafta": 2,
+    "tanim": "Web üzerindeki bir kaynağın tam adresini ve ona hangi protokolle nasıl erişileceğini belirten; şema, alan adı, yol ve sorgu dizesi gibi bileşenlerden oluşan standart konumlayıcıdır.",
+    "ornek": "https://ogrenci.bozok.edu.tr/notlar?ders=BMH231#vize adresinde #vize kısmı sayfa içi bölümü gösterir ve sunucuya gönderilmez."
+  },
+  {
+    "id": 4,
+    "terim": "Dal (Dallanma)",
+    "ingilizce": "Branch",
+    "hafta": 4,
+    "tanim": "Git deposunda ana çalışma hattındaki (main) çalışan kodu bozmadan yeni özellikler geliştirmek veya hata düzeltmek için oluşturulan bağımsız çalışma hattıdır.",
+    "ornek": "İletişim sayfasını eklerken ana projeyi etkilememek için git switch -c iletisim komutuyla yeni bir dal açıp işimiz bitince main ile birleştiririz."
+  },
+  {
+    "id": 5,
+    "terim": "Birleştirme Çakışması",
+    "ingilizce": "Merge Conflict",
+    "hafta": 4,
+    "tanim": "İki farklı dalda veya ekip arkadaşında aynı dosyanın aynı satırı farklı biçimlerde değiştirildiğinde Git'in otomatik birleştirme yapamayıp kararı geliştiriciye bıraktığı durumdur.",
+    "ornek": "İki kişi stil.css dosyasındaki başlık rengini farklı yaptığında Git dosyaya <<<<<<< HEAD işaretleri ekler ve doğru satırı seçip commit atmamızı bekler."
+  },
+  {
+    "id": 6,
+    "terim": "Paket Yöneticisi",
+    "ingilizce": "Package Manager",
+    "hafta": 4,
+    "tanim": "Başkalarının yazdığı hazır kütüphaneleri (paketleri) projeye indiren, sürümlerini ve alt bağımlılıklarını otomatik olarak yöneten araçtır.",
+    "ornek": "Tarih hesaplamalarını sıfırdan yazmak yerine uçbirimde npm install dayjs komutunu çalıştırarak hazır paketi projemize dahil ederiz."
+  },
+  {
+    "id": 7,
+    "terim": "Kutu Modeli",
+    "ingilizce": "CSS Box Model",
+    "hafta": 5,
+    "tanim": "HTML sayfasındaki her öğeyi içerik (content), iç boşluk (padding), kenarlık (border) ve dış boşluk (margin) katmanlarından oluşan dikdörtgen bir kutu olarak ele alan yapıdır.",
+    "ornek": "Bir kartın genişliğine padding ve border değerlerinin de dahil edilip taşma yapmaması için CSS'te box-sizing: border-box kuralını kullanırız."
+  },
+  {
+    "id": 8,
+    "terim": "CSS Grid",
+    "ingilizce": "CSS Grid Layout",
+    "hafta": 5,
+    "tanim": "Web sayfasındaki öğeleri hem satır hem de sütun ekseninde iki boyutlu bir ızgara sistemine göre yerleştirmeyi sağlayan modern CSS düzen modelidir.",
+    "ornek": "Proje kartlarını medya sorgusu yazmadan ekran genişliğine göre otomatik sığdırmak için grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)) kullanılır."
+  },
+  {
+    "id": 9,
+    "terim": "Duyarlı Tasarım",
+    "ingilizce": "Responsive Design",
+    "hafta": 5,
+    "tanim": "Tek bir HTML yapısının viewport etiketi, esnek birimler ve medya sorguları (@media) kullanılarak telefon, tablet ve masaüstü ekranlara otomatik uyum sağlamasıdır.",
+    "ornek": "Ekran genişliği 600 pikselin altına düştüğünde yan yana duran üst menüyü alt alta dizmek için @media (max-width: 600px) kuralı yazılır."
+  },
+  {
+    "id": 10,
+    "terim": "Dizi Metotları",
+    "ingilizce": "Array Methods (map, filter, find)",
+    "hafta": 6,
+    "tanim": "JavaScript'te bir dizi içerisindeki elemanları döngü kurmaya gerek kalmadan dönüştürmeyi, belirli bir koşula göre süzmeyi veya aranan ilk öğeyi bulmayı sağlayan fonksiyonlardır.",
+    "ornek": "notlar.filter(n => n >= 50) kodu, notlar dizisindeki 50 ve üzeri tüm geçer notlardan yeni bir dizi oluşturur."
+  },
+  {
+    "id": 11,
+    "terim": "Öntanımlı Davranışı Engelleme",
+    "ingilizce": "preventDefault",
+    "hafta": 6,
+    "tanim": "Tarayıcının bir olay gerçekleştiğinde otomatik olarak yaptığı standart işlemi (örneğin form gönderilince sayfayı yenilemesini) JavaScript ile durduran metottur.",
+    "ornek": "İletişim formu gönderilirken sayfanın yenilenmesini engellemek ve önce alanları kontrol etmek için olay.preventDefault() çağrılır."
+  },
+  {
+    "id": 12,
+    "terim": "Async / Await",
+    "ingilizce": "Async / Await",
+    "hafta": 7,
+    "tanim": "Promise tabanlı asenkron işlemleri, karmaşık .then() zincirleri kurmadan sanki senkron (satır satır bekleyen) kodmuş gibi okunaklı yazmayı sağlayan JavaScript sözdizimidir.",
+    "ornek": "async bir fonksiyon içinde const yanit = await fetch('/api/projeler') yazarak sunucu cevabı gelene kadar ilgili satırın beklemesini sağlarız."
+  },
+  {
+    "id": 13,
+    "terim": "REST",
+    "ingilizce": "Representational State Transfer",
+    "hafta": 7,
+    "tanim": "Web API'lerini kaynak odaklı URL'ler, standart HTTP yöntemleri (GET, POST, PUT, DELETE) ve anlamlı HTTP durum kodları üzerine kurmayı esas alan mimari tarzdır.",
+    "ornek": "Projeleri listelemek için GET /api/projeler, yeni proje eklemek için POST /api/projeler uç noktalarını kullanmak REST ilkelerine uygundur."
+  },
+  {
+    "id": 14,
+    "terim": "Props",
+    "ingilizce": "Properties",
+    "hafta": 9,
+    "tanim": "Frontend framework'lerinde üst bileşenin alt bileşene tek yönlü veri akışıyla aktardığı, alt bileşen tarafından yalnızca okunabilen girdi parametreleridir.",
+    "ornek": "Ana sayfa (App) bileşeninin her bir <ProjeKarti> bileşenine proje başlığı ve beğeni sayısı bilgisini dışarıdan göndermesi props ile yapılır."
+  },
+  {
+    "id": 15,
+    "terim": "Tek Yönlü Veri Akışı",
+    "ingilizce": "One-Way Data Flow",
+    "hafta": 9,
+    "tanim": "Bileşen tabanlı arayüzlerde verinin üst bileşenden alt bileşene props ile aşağı doğru akması, değişiklik isteklerinin ise alt bileşenden üst bileşene olaylar (event) aracılığıyla iletilmesi prensibidir.",
+    "ornek": "Proje kartındaki 'Beğen' düğmesine tıklandığında alt bileşen veriyi doğrudan değiştirmez; üst bileşene olay gönderir ve durumu yalnızca verinin sahibi olan üst bileşen günceller."
+  }
+]
