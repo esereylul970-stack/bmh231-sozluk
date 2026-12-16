@@ -118,5 +118,85 @@
     "hafta": 9,
     "tanim": "Bileşen tabanlı arayüzlerde verinin üst bileşenden alt bileşene props ile aşağı doğru akması, değişiklik isteklerinin ise alt bileşenden üst bileşene olaylar (event) aracılığıyla iletilmesi prensibidir.",
     "ornek": "Proje kartındaki 'Beğen' düğmesine tıklandığında alt bileşen veriyi doğrudan değiştirmez; üst bileşene olay gönderir ve durumu yalnızca verinin sahibi olan üst bileşen günceller"
+  }{
+    "id": 16,
+    "terim": "CSR",
+    "ingilizce": "Client-Side Rendering",
+    "hafta": 10,
+    "tanim": "Sunucunun tarayıcıya çoğunlukla boş bir HTML ve JavaScript dosyaları gönderdiği, sayfa içeriğinin ise tarayıcıda JavaScript çalıştırılarak üretildiği render stratejisidir.",
+    "ornek": "Tek sayfa uygulamalarında (SPA) sayfa kaynağına bakıldığında içerik yerine boş bir kapsayıcı div ve betik dosyası görülür."
+  },
+  {
+    "id": 17,
+    "terim": "SSR",
+    "ingilizce": "Server-Side Rendering",
+    "hafta": 10,
+    "tanim": "Kullanıcı sayfayı her istediğinde sunucunun güncel verileri alıp dolu HTML sayfasını o anda üreterek tarayıcıya gönderdiği render yaklaşımıdır.",
+    "ornek": "Haber siteleri veya güncel fiyatlı e-ticaret ürün sayfaları, ilk açılışın hızlı görünmesi ve arama motorlarının içeriği görmesi için SSR kullanır."
+  },
+  {
+    "id": 18,
+    "terim": "SSG",
+    "ingilizce": "Static Site Generation",
+    "hafta": 10,
+    "tanim": "Sayfa HTML dosyalarının kullanıcı isteği sırasında değil, proje derlenirken (build aşamasında) bir kez üretilip hazır olarak sunulduğu render stratejisidir.",
+    "ornek": "İçeriği seyrek değişen dokümantasyon siteleri veya bloglar derlemede statik HTML'e dönüştürülerek hızlıca sunulur."
+  },
+  {
+    "id": 19,
+    "terim": "Hydration",
+    "ingilizce": "Hydration (Canlandırma)",
+    "hafta": 10,
+    "tanim": "Sunucuda önceden üretilen HTML öğelerine istemci tarafında JavaScript olay dinleyicilerinin bağlanarak sayfanın etkileşimli hâle getirilmesi sürecidir.",
+    "ornek": "SSR ile gelen sayfada metin ve düğmeler önce görünür; hidrasyon tamamlandığında tıklama olayları çalışır hâle gelir."
+  },
+  {
+    "id": 20,
+    "terim": "Meta-Framework",
+    "ingilizce": "Meta-Framework",
+    "hafta": 10,
+    "tanim": "React veya Vue gibi arayüz framework'lerinin üzerine SSR/SSG/ISR render seçimi, dosya tabanlı yönlendirme ve API rotaları gibi özellikleri ekleyen üst çatılardır.",
+    "ornek": "React tabanlı projelerde sayfa bazlı render stratejisi seçmek ve sunucu rotaları eklemek için Next.js kullanılır."
+  },
+  {
+    "id": 21,
+    "terim": "Backend",
+    "ingilizce": "Backend (Sunucu Tarafı)",
+    "hafta": 11,
+    "tanim": "Kullanıcının doğrudan görmediği sunucu tarafı yazılımdır; gelen HTTP isteklerini karşılar, kimlik ve yetki denetimi yapar, iş kurallarını uygular, veritabanıyla çalışır ve HTML veya JSON üretir.",
+    "ornek": "Öğretim elemanının girdiği sınav notunun 0-100 aralığında olduğunu denetleyip veritabanına kaydeden kısım backend'dir."
+  },
+  {
+    "id": 22,
+    "terim": "Yönlendirme",
+    "ingilizce": "Routing",
+    "hafta": 11,
+    "tanim": "Sunucuya gelen HTTP isteğinin adresini (URL yolunu) ve yöntemini (GET, POST vb.) inceleyip onu işleyecek uygun işlev veya denetleyiciyle eşleştiren yapıdır.",
+    "ornek": "GET /api/kavramlar isteğini kavram listesini döndüren fonksiyona yönlendirmek bir routing işlemidir."
+  },
+  {
+    "id": 23,
+    "terim": "Ara Katman",
+    "ingilizce": "Middleware",
+    "hafta": 11,
+    "tanim": "İstemciden gelen istek ile sunucunun vereceği yanıt arasında sırayla çalışan; istek gövdesini ayrıştırma, log tutma veya oturum/yetki kontrolü yapan ara işlevlerdir.",
+    "ornek": "Gelen isteklerde JSON gövdesini okumak veya yetkisiz kullanıcıyı asıl işleme girmeden engellemek için ara katman kullanılır."
+  },
+  {
+    "id": 24,
+    "terim": "ORM",
+    "ingilizce": "Object-Relational Mapping",
+    "hafta": 11,
+    "tanim": "Veritabanındaki tabloları ve kayıtları, ham SQL sorguları yazmak yerine programlama dilindeki nesneler ve metotlar üzerinden yönetmeyi sağlayan nesne-ilişki eşleme tekniğidir.",
+    "ornek": "Veritabanındaki kavram kayıtlarını nesne metotlarıyla çekmek veya kaydetmek için ORM kullanmak SQL yazımını soyutlar."
+  },
+  {
+    "id": 25,
+    "terim": "MVC",
+    "ingilizce": "Model-View-Controller",
+    "hafta": 11,
+    "tanim": "Uygulama kodunu veri ve iş kuralları (Model), kullanıcıya sunulan görünüm (View) ve isteği yönetip ikisi arasında koordinasyon sağlayan denetleyici (Controller) olarak üç göreve ayıran mimari desendir.",
+    "ornek": "ASP.NET Core MVC ve Laravel'de isteği Controller karşılar, veriyi Model üzerinden alır ve sonucu View ile yanıtlar."
   }
+  
 ]
