@@ -117,6 +117,6 @@
     "ingilizce": "One-Way Data Flow",
     "hafta": 9,
     "tanim": "Bileşen tabanlı arayüzlerde verinin üst bileşenden alt bileşene props ile aşağı doğru akması, değişiklik isteklerinin ise alt bileşenden üst bileşene olaylar (event) aracılığıyla iletilmesi prensibidir.",
-    "ornek": "Proje kartındaki 'Beğen' düğmesine tıklandığında alt bileşen veriyi doğrudan değiştirmez; üst bileşene olay gönderir ve durumu yalnızca verinin sahibi olan üst bileşen günceller."
+    "ornek": "Proje kartındaki 'Beğen' düğmesine tıklandığında alt bileşen veriyi doğrudan değiştirmez; üst bileşene olay gönderir ve durumu yalnızca verinin sahibi olan üst bileşen günceller"
   }
 ]
